@@ -1,0 +1,11 @@
+{
+  "project": "Dragonfly Mathematics",
+  "discipline": "Mathematics",
+  "volume": 2,
+  "repository": "dragonfly-mathematics-2",
+  "previous_volume": "dragonfly-mathematics",
+  "active_until_full": "dragonfly-mathematics",
+  "next_volume": "dragonfly-mathematics-2",
+  "central_source": "andradepsa/dragonfly",
+  "limit_bytes": 1000000000
+}
